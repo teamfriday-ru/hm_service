@@ -1,0 +1,18 @@
+# Версии ML-стека закреплены под сохранённую модель (обучалась на sklearn 1.5.1),
+# чтобы joblib-пайплайн загружался без несовместимости pickle.
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+matplotlib==3.9.2
+joblib==1.4.2
+
+# torch ставится CPU-версией в Dockerfile отдельно (--index-url .../cpu)
+torch>=2.0
+
+# Веб-сервис и тесты
+fastapi>=0.100
+uvicorn[standard]>=0.23
+pydantic>=2.0
+pytest>=7.0
+httpx>=0.24

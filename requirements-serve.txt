@@ -1,0 +1,13 @@
+# Зависимости ТОЛЬКО для сервиса (инференс лучшей модели LogReg).
+# Без torch/matplotlib/pytest — образ легче. Полный набор для обучения/тестов —
+# в requirements.txt. Если лучшей моделью окажется LSTM — нужен torch
+# (тогда используйте requirements.txt).
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+joblib==1.4.2
+fastapi>=0.100
+uvicorn[standard]>=0.23
+pydantic>=2.0
+httpx>=0.24

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Сгенерированные артефакты (воспроизводятся через run_pipeline.py)
+models/*.joblib
+models/*.pt
+models/best_model.json
+reports/*.png
